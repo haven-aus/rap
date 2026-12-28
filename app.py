@@ -20,11 +20,11 @@ def shuffle(paragraph, words):
   return words
 
 
-st.title("Dyslexpert Rap Shuffle")
+st.title("Super Dyslexpert Rap Shuffle Supreme")
 st.write("Enter 10 unique words below, separated by spaces or new lines.")
 
 # Replaces the 10 input() calls with a single text box
-user_input = st.text_area("", height=150)
+user_input = st.text_area("I LOVE YOUUUUU", height=150)
 
 if st.button("Generate"):
   # Splits the input by any whitespace (spaces, tabs, or enters)
